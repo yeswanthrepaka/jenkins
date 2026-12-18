@@ -32,17 +32,17 @@ pipeline {
                 }
             }
         }
+    }
 
-        post {
-            always {
-                echo "Hi i always say hello"
-            }
-            success {
-                echo "Pipeline success"
-            }
-            failure {
-                echo "Pipeline failed"
-            }
+    post {
+        always {
+            echo "Hi i always say hello"
+        }
+        success {
+            echo "Pipeline success"
+        }
+        failure {
+            echo "Pipeline failed"
         }
     }
 }

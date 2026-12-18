@@ -33,7 +33,7 @@ pipeline {
             }
         }
     }
-
+    // post build
     post {
         always {
             echo "Hi i always say hello"
